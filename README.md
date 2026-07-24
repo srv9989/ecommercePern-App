@@ -1,4 +1,8 @@
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2ca4fcf7-8811-43fd-bc40-023de172e369" />
+<img width="1392" height="908" alt="Screenshot 2026-07-23 at 5 57 29 PM" src="https://github.com/user-attachments/assets/d859e0f0-3b25-4d61-839a-7590c0cd1ef7" />
+<img width="1470" height="854" alt="Screenshot 2026-07-23 at 5 58 48 PM" src="https://github.com/user-attachments/assets/6ffb1de8-9610-40b9-b182-1552d05b8aa5" />
+
+
 # 🛒 PERN Stack E-Commerce Platform
 
 A full-stack production-style E-Commerce application built using the PERN stack (PostgreSQL, Express.js, React, Node.js). 
