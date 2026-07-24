@@ -1,13 +1,23 @@
+# 🛒 PERN Stack E-Commerce Platform
+
+🚀 **Live Demo:** https://ecommercepern-app.onrender.com
+
+## 📌 About This Project
+
+I built this project to understand how real-world full-stack applications are designed, developed, and deployed. My goal was to create a production-style E-Commerce platform while learning how different services work together in a modern software architecture.
+
+Instead of building only a basic CRUD application, I implemented complete user flows including authentication, role-based authorization, payments, real-time communication, file uploads, monitoring, and deployment.
+
+This project helped me gain practical experience with backend architecture, database design, third-party integrations, webhooks, security, and cloud deployment.
+
+The application is built using the **PERN stack (PostgreSQL, Express.js, React, Node.js)** and integrates modern tools used in real production environments.
+
+
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2ca4fcf7-8811-43fd-bc40-023de172e369" />
 <img width="1392" height="908" alt="Screenshot 2026-07-23 at 5 57 29 PM" src="https://github.com/user-attachments/assets/d859e0f0-3b25-4d61-839a-7590c0cd1ef7" />
 <img width="1470" height="854" alt="Screenshot 2026-07-23 at 5 58 48 PM" src="https://github.com/user-attachments/assets/6ffb1de8-9610-40b9-b182-1552d05b8aa5" />
 
 
-# 🛒 PERN Stack E-Commerce Platform
-
-A full-stack production-style E-Commerce application built using the PERN stack (PostgreSQL, Express.js, React, Node.js). 
-
-This project includes authentication, product management, payments, real-time communication, admin features, monitoring, and deployment. The goal was to build a complete scalable application following real-world software engineering practices.
 
 ## 🚀 Features
 
